@@ -1,0 +1,1 @@
+This is a landing page exercise for The Odin Project.
